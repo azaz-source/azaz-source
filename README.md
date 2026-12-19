@@ -3,7 +3,7 @@
 <!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7c3aed&height=220&section=header&text=Azaz%20Haider&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineer%20%7C%20AI%2FML%20%26%20Full%20Stack%20Developer%20%7C%20Embedded%20Systems&descAlignY=58&descSize=18" alt="Azaz Haider header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7c3aed&height=220&section=header&text=Azaz%20Haider&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineer%20%7C%20AI%20%26%20Full%20Stack%20Developer%20%7C%20Embedded%20Systems&descAlignY=58&descSize=18" alt="Azaz Haider header" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=760&lines=Building+things+that+think+and+things+that+blink;AI%2FML+%7C+Full+Stack+%7C+Embedded+Systems;AI%2FML+Engineer+Intern+at+Cybrify;Open+to+full-time+%7C+part-time+%7C+collaborations" alt="Typing animation" />
@@ -20,7 +20,7 @@
 <a href="mailto:azaz.haider.naqvi@gmail.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gmail_icon_(2020).svg?width=64" height="40" alt="Email"/></a>&nbsp;&nbsp;
 <a href="https://linkedin.com/in/azaz-haider"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/LinkedIn_logo_initials.png?width=64" height="40" alt="LinkedIn"/></a>&nbsp;&nbsp;
 <a href="https://wa.me/923707147012"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/WhatsApp.svg?width=64" height="40" alt="WhatsApp"/></a>&nbsp;&nbsp;
-<a href="https://x.com/azaz_haider110"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/X_logo_2023_original.svg?width=64" height="40" alt="X (Twitter)"/></a>&nbsp;&nbsp;
+<a href="https://x.com/azaz_haider110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"><img src="https://cdn.simpleicons.org/x/000000" height="40" alt="X (Twitter)"/></picture></a>&nbsp;&nbsp;
 <a href="https://instagram.com/azaz._.haider"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Instagram_logo_2016.svg?width=64" height="40" alt="Instagram"/></a>&nbsp;&nbsp;
 <a href="https://fb.com/azaz.haider"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Facebook_f_logo_(2019).svg?width=64" height="40" alt="Facebook"/></a>
 
