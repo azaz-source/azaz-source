@@ -1,11 +1,18 @@
-<!-- Save as README.md in the PUBLIC repo azaz-source/azaz-source. Also upload assets/banner.svg and assets/footer.svg to an "assets" folder in that repo (main branch). -->
+<!-- Save this file as README.md inside the PUBLIC repo azaz-source/azaz-source. It needs no other files. -->
 
 <!-- ================= HEADER ================= -->
 <div align="center">
 
 <h1>👨‍💻 Azaz Haider</h1>
 
-<img src="https://raw.githubusercontent.com/azaz-source/azaz-source/main/assets/banner.svg" alt="Computer Engineer · AI & Full Stack · Embedded Systems" width="100%"/>
+<img src="https://img.shields.io/badge/Computer%20Engineer-0e75b6?style=for-the-badge" alt="Computer Engineer"/>
+<img src="https://img.shields.io/badge/AI%20%26%20ML-7c3aed?style=for-the-badge" alt="AI and ML"/>
+<img src="https://img.shields.io/badge/Full%20Stack-0e75b6?style=for-the-badge" alt="Full Stack"/>
+<img src="https://img.shields.io/badge/Embedded%20Systems-7c3aed?style=for-the-badge" alt="Embedded Systems"/>
+
+<img src="https://img.shields.io/badge/Open%20to-Full--time%20%7C%20Part--time%20%7C%20Collaborations-10b981?style=for-the-badge" alt="Open to full-time, part-time and collaborations"/>
+
+<sub><i>Building things that think and things that blink</i></sub>
 
 <br/>
 
@@ -110,19 +117,6 @@ class Azaz:
 
 </div>
 
-### 🐍 Contribution Graph
-
-<!-- Generated inside your own repo by the snake.yml GitHub Action, so it never depends on a third-party server. Run the workflow once (see instructions) before this image appears. -->
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-source/azaz-source/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azaz-source/azaz-source/output/github-snake.svg" />
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/azaz-source/azaz-source/output/github-snake.svg" width="100%"/>
-</picture>
-
-</div>
-
 ### 🧩 Commit Graph
 
 <div align="center">
@@ -153,6 +147,6 @@ class Azaz:
 
 ### 💡 *"First, solve the problem. Then, write the code."*
 
-<img src="https://raw.githubusercontent.com/azaz-source/azaz-source/main/assets/footer.svg" alt="Footer" width="100%"/>
+
 
 </div>
