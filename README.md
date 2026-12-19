@@ -1,12 +1,12 @@
-<!-- Save this file as README.md inside a PUBLIC repo named exactly: azaz-source/azaz-source -->
+<!-- Save this file as README.md inside the PUBLIC repo azaz-source/azaz-source -->
 
 <!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7c3aed&height=220&section=header&text=Azaz%20Haider&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Embedded%20%26%20AI%20Tinkerer&descAlignY=58&descSize=18" alt="Azaz Haider header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7c3aed&height=220&section=header&text=Azaz%20Haider&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineer%20%7C%20AI%2FML%20%26%20Full%20Stack%20Developer%20%7C%20Embedded%20Systems&descAlignY=58&descSize=18" alt="Azaz Haider header" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+things+that+think+and+things+that+blink;Full+Stack+%7C+Embedded+Systems+%7C+AI+Agents;Currently+learning+Laravel+%26+LangGraph;Open+to+internships+and+collaborations" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=760&lines=Building+things+that+think+and+things+that+blink;AI%2FML+%7C+Full+Stack+%7C+Embedded+Systems;AI%2FML+Engineer+Intern+at+Cybrify;Open+to+full-time+%7C+part-time+%7C+collaborations" alt="Typing animation" />
 </a>
 
 <br/>
@@ -16,11 +16,13 @@
 
 <br/><br/>
 
-<a href="mailto:azaz.haider.naqvi@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://linkedin.com/in/azaz-haider"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://x.com/azaz_haider110"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://instagram.com/azaz._.haider"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://fb.com/azaz.haider"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<!-- Official brand logos, all displayed at the same height (40px). Change height="40" to resize them all. -->
+<a href="mailto:azaz.haider.naqvi@gmail.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gmail_icon_(2020).svg?width=64" height="40" alt="Email"/></a>&nbsp;&nbsp;
+<a href="https://linkedin.com/in/azaz-haider"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/LinkedIn_logo_initials.png?width=64" height="40" alt="LinkedIn"/></a>&nbsp;&nbsp;
+<a href="https://wa.me/923707147012"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/WhatsApp.svg?width=64" height="40" alt="WhatsApp"/></a>&nbsp;&nbsp;
+<a href="https://x.com/azaz_haider110"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/X_logo_2023_original.svg?width=64" height="40" alt="X (Twitter)"/></a>&nbsp;&nbsp;
+<a href="https://instagram.com/azaz._.haider"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Instagram_logo_2016.svg?width=64" height="40" alt="Instagram"/></a>&nbsp;&nbsp;
+<a href="https://fb.com/azaz.haider"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Facebook_f_logo_(2019).svg?width=64" height="40" alt="Facebook"/></a>
 
 </div>
 
@@ -28,30 +30,44 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Engineering student at **BZU Multan** who enjoys building things that connect hardware, software and AI: microcontrollers that talk to databases, web apps that run real systems, and agents that make decisions on their own. I'm graduating in **2027** and **open to internships and collaborations**.
+I'm a Computer Engineering student at **Bahauddin Zakariya University (BZU), Multan**, graduating in **2028**. I enjoy building things that connect hardware, software and AI: microcontrollers that talk to databases, web apps that run real systems, and agents that make decisions on their own.
+
+I've worked as an intern at **Blue Cascade**, a multinational company, and I'm currently an **AI/ML Engineer Intern at Cybrify**. I'm **open to full-time, part-time and collaboration opportunities** in my field.
 
 ```python
 class Azaz:
     name         = "Azaz Haider"
     role         = "Computer Engineering Student"
     university   = "Bahauddin Zakariya University (BZU), Multan 🇵🇰"
-    graduating   = 2027
+    graduating   = 2028
 
-    focus        = ["Embedded Systems", "Full Stack Development", "AI Agents"]
+    focus        = ["AI/ML", "Full Stack Development", "Embedded Systems"]
     building     = ["GlassBox-Web-OS", "LangGraph agents", "ESP32 + RFID hardware"]
     learning     = ["Laravel", "LangChain", "LangGraph"]
-    open_to      = ["Internships", "Collaborations"]
+    open_to      = ["Full-time", "Part-time", "Collaborations"]
     ask_me_about = ["Full Stack Development", "Embedded Systems", "Signal Processing"]
-
-    def say_hi(self):
-        return "Let's build something great together 🚀"
 ```
 
 <div align="center">
 
-| 🔌 Embedded | 🌐 Full Stack | 🤖 AI Agents | 🎮 Systems & Graphics |
+🚀 **Let's build something great together.**
+
+</div>
+
+### 💼 Experience
+
+| Role | Company | Period | Highlights |
+|:--|:--|:--|:--|
+| **AI/ML Engineer Intern** | Cybrify | Sep 2026 – Present | Python, TensorFlow, PyTorch, scikit-learn |
+| **Intern** | Blue Cascade (multinational company) | Jun – Aug 2026 | On-site, Multan |
+
+### 🎯 What I Do
+
+<div align="center">
+
+| 🤖 AI / ML | 🌐 Full Stack | 🔌 Embedded | 🎮 Systems & Graphics |
 |:---:|:---:|:---:|:---:|
-| ESP32, Arduino, RFID, MATLAB signal processing | HTML/CSS/JS, Laravel, REST APIs | LangGraph, LangChain, Groq | C++, Android NDK, OpenGL ES 3.0 |
+| Python, TensorFlow, PyTorch, LangChain, LangGraph | HTML/CSS/JS, PHP, Laravel, MySQL, REST APIs | ESP32, Arduino, RFID, MATLAB signal processing | C++, Android NDK, OpenGL ES 3.0 |
 
 </div>
 
@@ -68,7 +84,7 @@ class Azaz:
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,php&theme=dark" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,ts,php&theme=dark" alt="Languages"/>
 
 **Frontend & Backend**
 
@@ -80,31 +96,13 @@ class Azaz:
 
 **Tools, AI & Hardware**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,postman,arduino,androidstudio,flutter,unity,blender,pytorch,matlab,pandas&theme=dark" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,arduino,androidstudio,flutter,unity,blender,pytorch,tensorflow,matlab,pandas&theme=dark" alt="Tools"/>
 
 </div>
 
 <!-- ================= ANALYTICS ================= -->
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<!-- These two cards run on a free public server that is sometimes down or rate-limited. If they show as broken, wait a few minutes and refresh. -->
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=azaz-source&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github&cache_seconds=86400" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azaz-source&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Top languages"/>
-
-</div>
-
-### 🏆 At a Glance
-
-<div align="center">
-
-| 📦 Public Repos | 👥 Followers | ➡️ Following | 📝 Gists |
-|:---:|:---:|:---:|:---:|
-| <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fazaz-source&query=%24.public_repos&label=&color=0e75b6&style=for-the-badge" alt="Repos"/> | <img src="https://img.shields.io/github/followers/azaz-source?label=&style=for-the-badge&color=10b981" alt="Followers"/> | <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fazaz-source&query=%24.following&label=&color=7c3aed&style=for-the-badge" alt="Following"/> | <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fazaz-source&query=%24.public_gists&label=&color=f59e0b&style=for-the-badge" alt="Gists"/> |
-
-</div>
+## 📊 GitHub Activity
 
 ### 🔥 Contribution Streak
 
@@ -114,11 +112,16 @@ class Azaz:
 
 </div>
 
-### 📈 Contribution Activity Graph
+### 🐍 Contribution Graph
 
+<!-- Generated inside your own repo by the snake.yml GitHub Action, so it never depends on a third-party server. Run the workflow once (see instructions) before this image appears. -->
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=azaz-source&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20Graph" alt="Contribution activity graph" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-source/azaz-source/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azaz-source/azaz-source/output/github-snake.svg" />
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/azaz-source/azaz-source/output/github-snake.svg" width="100%"/>
+</picture>
 
 </div>
 
@@ -128,58 +131,23 @@ class Azaz:
 
 <img src="https://ghchart.rshah.org/0e75b6/azaz-source" alt="Commit graph" width="95%"/>
 
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=azaz-source&theme=tokyonight" height="170" alt="Profile details"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=azaz-source&theme=tokyonight" height="170" alt="Repos per language"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=azaz-source&theme=tokyonight" height="170" alt="Most commit language"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=azaz-source&theme=tokyonight" height="170" alt="Stats"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=azaz-source&theme=tokyonight&utcOffset=5" height="170" alt="Productive time"/>
-
 </div>
 
 <!-- ================= FEATURED PROJECTS ================= -->
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/roshaanahsan/GlassBox-Web-OS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=roshaanahsan&repo=GlassBox-Web-OS&theme=tokyonight&hide_border=true" alt="GlassBox-Web-OS"/>
-</a>
-<a href="https://github.com/azaz-source/Street-Syndicate">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=azaz-source&repo=Street-Syndicate&theme=tokyonight&hide_border=true" alt="Street Syndicate"/>
-</a>
-
-<a href="https://github.com/azaz-source/Smart-Lab-Borrowing-System">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=azaz-source&repo=Smart-Lab-Borrowing-System&theme=tokyonight&hide_border=true" alt="Smart Lab Borrowing System"/>
-</a>
-<a href="https://github.com/azaz-source/Order-Fulfillment-LangGraph">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=azaz-source&repo=Order-Fulfillment-LangGraph&theme=tokyonight&hide_border=true" alt="Order Fulfillment LangGraph"/>
-</a>
-
-</div>
+<!-- Every link below points to a repo that exists. For rows without a link, add the exact repo URL from your GitHub account. -->
 
 | Project | What it is | Tech |
 |:--|:--|:--|
-| 🪟 [**GlassBox-Web-OS**](https://github.com/roshaanahsan/GlassBox-Web-OS) | A glassmorphism, browser-based desktop OS experience | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/-HTML%2FCSS-E34F26?logo=html5&logoColor=white) |
-| 🥊 [**Street Syndicate**](https://github.com/azaz-source/Street-Syndicate) | Android fighting game with a custom OpenGL ES 3.0 renderer | ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) ![Android](https://img.shields.io/badge/-Android%20NDK-3DDC84?logo=android&logoColor=white) |
-| 🔬 [**Smart Lab Borrowing System**](https://github.com/azaz-source/Smart-Lab-Borrowing-System) | RFID equipment borrowing with deadlock detection on ESP32 | ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?logo=espressif&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white) |
-| 🛒 [**Order Fulfillment Agent**](https://github.com/azaz-source/Order-Fulfillment-LangGraph) | LangGraph workflow with 26 nodes, conditional routing and LLM-powered fraud and returns handling | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?logo=langchain&logoColor=white) |
+| 🛒 **Order Fulfillment Agent** | LangGraph workflow with 26 nodes, conditional routing and LLM-powered fraud and returns handling | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?logo=langchain&logoColor=white) |
 | 💬 **Math Tutor Chat API** | Stateless `POST /chat` backend using LangChain + Groq with a math-only persona | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![Groq](https://img.shields.io/badge/-Groq-F55036) |
-
-<!-- ================= TROPHIES ================= -->
-
-## 🏅 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=azaz-source&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trophies"/>
-
-</div>
+| 🔬 [**Smart Lab Borrowing System**](https://github.com/azaz-source/Smart-Lab-Allocation-System) | RFID equipment borrowing with deadlock detection on ESP32, with an LCD interface | ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?logo=espressif&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white) |
+| 🥊 **Street Syndicate** | Android fighting game with a custom OpenGL ES 3.0 renderer | ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) ![Android](https://img.shields.io/badge/-Android%20NDK-3DDC84?logo=android&logoColor=white) |
+| 📨 [**Laravel Contact Form API**](https://github.com/azaz-source/Laravel-Contact-Form-API) | RESTful API that validates incoming requests and stores contact messages in MySQL | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white) |
+| 🎵 [**Media Player**](https://github.com/azaz-source/Media-Player) | Desktop media player application | ![C#](https://img.shields.io/badge/-C%23-239120?logo=csharp&logoColor=white) |
+| 🪟 [**GlassBox-Web-OS**](https://github.com/roshaanahsan/GlassBox-Web-OS) | A glassmorphism, browser-based desktop OS experience | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/-HTML%2FCSS-E34F26?logo=html5&logoColor=white) |
 
 <!-- ================= FOOTER ================= -->
 
