@@ -3,16 +3,13 @@
 <!-- ================= HEADER ================= -->
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7c3aed&height=120&section=header" alt="" width="100%"/>
+
 <h1>👨‍💻 Azaz Haider</h1>
 
-<img src="https://img.shields.io/badge/Computer%20Engineer-0e75b6?style=for-the-badge" alt="Computer Engineer"/>
-<img src="https://img.shields.io/badge/AI%20%26%20ML-7c3aed?style=for-the-badge" alt="AI and ML"/>
-<img src="https://img.shields.io/badge/Full%20Stack-0e75b6?style=for-the-badge" alt="Full Stack"/>
-<img src="https://img.shields.io/badge/Embedded%20Systems-7c3aed?style=for-the-badge" alt="Embedded Systems"/>
-
-<img src="https://img.shields.io/badge/Open%20to-Full--time%20%7C%20Part--time%20%7C%20Collaborations-10b981?style=for-the-badge" alt="Open to full-time, part-time and collaborations"/>
-
-<sub><i>Building things that think and things that blink</i></sub>
+<a href="https://github.com/azaz-source">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Building+things+that+think+and+things+that+blink;AI+%26+ML+%7C+Full+Stack+%7C+Embedded+Systems;AI%2FML+Engineer+Intern+at+Cybrify;Open+to+full-time+%7C+part-time+%7C+collaborations" alt="Building things that think and things that blink" />
+</a>
 
 <br/>
 
@@ -145,8 +142,10 @@ class Azaz:
 
 <div align="center">
 
-### 💡 *"First, solve the problem. Then, write the code."*
+<a href="https://github.com/azaz-source">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&height=45&lines=First%2C+solve+the+problem.+Then%2C+write+the+code.;Thanks+for+visiting+my+profile+%F0%9F%91%8B;Let%27s+build+something+great+together" alt="First, solve the problem. Then, write the code." />
+</a>
 
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0e75b6&height=120&section=footer" alt="" width="100%"/>
 
 </div>
