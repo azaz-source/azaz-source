@@ -13,8 +13,8 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=azaz-source&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/azaz-source?label=Followers&style=for-the-badge&logo=github&color=7c3aed" alt="Followers" />
+<!-- <img src="https://komarev.com/ghpvc/?username=azaz-source&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/azaz-source?label=Followers&style=for-the-badge&logo=github&color=7c3aed" alt="Followers" /> -->
 
 <br/><br/>
 
