@@ -1,13 +1,11 @@
-<!-- Save this file as README.md inside the PUBLIC repo azaz-source/azaz-source -->
+<!-- Save as README.md in the PUBLIC repo azaz-source/azaz-source. Also upload assets/banner.svg and assets/footer.svg to an "assets" folder in that repo (main branch). -->
 
 <!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7c3aed&height=220&section=header&text=Azaz%20Haider&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineer%20%7C%20AI%20%26%20Full%20Stack%20Developer%20%7C%20Embedded%20Systems&descAlignY=58&descSize=18" alt="Azaz Haider header" width="100%"/>
+<h1>👨‍💻 Azaz Haider</h1>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=760&lines=Building+things+that+think+and+things+that+blink;AI%2FML+%7C+Full+Stack+%7C+Embedded+Systems;AI%2FML+Engineer+Intern+at+Cybrify;Open+to+full-time+%7C+part-time+%7C+collaborations" alt="Typing animation" />
-</a>
+<img src="https://raw.githubusercontent.com/azaz-source/azaz-source/main/assets/banner.svg" alt="Computer Engineer · AI & Full Stack · Embedded Systems" width="100%"/>
 
 <br/>
 
@@ -155,6 +153,6 @@ class Azaz:
 
 ### 💡 *"First, solve the problem. Then, write the code."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0e75b6&height=120&section=footer" alt="Footer" width="100%"/>
+<img src="https://raw.githubusercontent.com/azaz-source/azaz-source/main/assets/footer.svg" alt="Footer" width="100%"/>
 
 </div>
